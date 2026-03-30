@@ -40,5 +40,10 @@ module.exports = {
         storage: storage,
         limits: 5 * 1024 * 1024,
         fileFilter: customFileFilterExcel
+    }),
+    // Chấp nhận mọi định dạng file (dùng cho tin nhắn)
+    uploadFile: multer({
+        storage: storage,
+        limits: 20 * 1024 * 1024  // 20MB
     })
 }
